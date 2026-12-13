@@ -1,0 +1,27 @@
+# ZwhooBoard config. Edit, save, then run /zb reload (no restart needed).
+# Colors use MiniMessage: <#c084fc>, <gradient:#a855f7:#6d28d9>text</gradient>, <bold>, <gray> ...
+# Placeholders: {player} {online} {max} {kills} {deaths} {kdr} {ip}
+# Any PlaceholderAPI placeholder also works, e.g. %vault_eco_balance_formatted%
+# Max 15 lines.
+
+server-address: "zwhoo.aternos.me"
+
+# How often the board refreshes, in ticks (20 = 1 second)
+update-ticks: 20
+
+# Worlds where the board is hidden
+disabled-worlds: []
+
+title: "<gradient:#e9d5ff:#a855f7:#7c3aed><bold>★ ZWHOO SMP ★</bold></gradient>"
+
+lines:
+  - "<gradient:#a855f7:#6d28d9><strikethrough>                    </strikethrough></gradient>"
+  - " "
+  - "<#c084fc>♛ <gray>Rank <dark_gray>» <#e9d5ff>%luckperms_primary_group_name%"
+  - "<#c084fc>✦ <gray>Money <dark_gray>» <#e9d5ff>%vault_eco_balance_formatted%"
+  - "<#c084fc>⚔ <gray>Kills <dark_gray>» <#e9d5ff>{kills}"
+  - "<#c084fc>☠ <gray>Deaths <dark_gray>» <#e9d5ff>{deaths}"
+  - "<#c084fc>❖ <gray>Online <dark_gray>» <#e9d5ff>{online}"
+  - "<dark_gray> "
+  - "<gradient:#c084fc:#7c3aed>➤ {ip}</gradient>"
+  - "<gradient:#a855f7:#6d28d9><strikethrough>                    </strikethrough></gradient><reset>"
